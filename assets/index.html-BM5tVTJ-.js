@@ -1,0 +1,9 @@
+import { B as createVNode, K as openBlock, L as createElementBlock, Y as resolveComponent, t as _plugin_vue_export_helper_default } from "./app-MQ8Lei1_.js";
+// docs/.vuepress/.temp/pages/frontend-fundamentals/code-snippet/practices/css/根据兄弟元素的数量来设置样式/index.html.vue
+var _pageData = JSON.parse("{\"path\":\"/frontend-fundamentals/code-snippet/practices/css/%E6%A0%B9%E6%8D%AE%E5%85%84%E5%BC%9F%E5%85%83%E7%B4%A0%E7%9A%84%E6%95%B0%E9%87%8F%E6%9D%A5%E8%AE%BE%E7%BD%AE%E6%A0%B7%E5%BC%8F/\",\"title\":\"根据兄弟元素的数量来设置样式\",\"lang\":\"en-US\",\"frontmatter\":{\"title\":\"根据兄弟元素的数量来设置样式\",\"article\":false,\"feed\":false,\"sitemap\":false,\"head\":[[\"script\",{\"type\":\"application/ld+json\"},\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"WebPage\\\",\\\"name\\\":\\\"根据兄弟元素的数量来设置样式\\\"}\"],[\"meta\",{\"property\":\"og:url\",\"content\":\"https://blog.windstone.work/frontend-fundamentals/code-snippet/practices/css/%E6%A0%B9%E6%8D%AE%E5%85%84%E5%BC%9F%E5%85%83%E7%B4%A0%E7%9A%84%E6%95%B0%E9%87%8F%E6%9D%A5%E8%AE%BE%E7%BD%AE%E6%A0%B7%E5%BC%8F/\"}],[\"meta\",{\"property\":\"og:site_name\",\"content\":\"风动之石的博客\"}],[\"meta\",{\"property\":\"og:title\",\"content\":\"根据兄弟元素的数量来设置样式\"}],[\"meta\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"meta\",{\"property\":\"og:locale\",\"content\":\"en-US\"}]]},\"git\":{},\"readingTime\":{\"minutes\":0,\"words\":1},\"filePathRelative\":null}");
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+	const _component_Catalog = resolveComponent("Catalog");
+	return openBlock(), createElementBlock("div", null, [createVNode(_component_Catalog)]);
+}
+var index_html_default = /*#__PURE__*/ _plugin_vue_export_helper_default({ name: "index.html.vue" }, [["render", _sfc_render], ["__file", "index.html.vue"]]);
+export { _pageData, index_html_default as default };

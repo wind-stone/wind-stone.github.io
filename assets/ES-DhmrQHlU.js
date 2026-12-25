@@ -1,0 +1,9 @@
+import { B as createVNode, K as openBlock, L as createElementBlock, Y as resolveComponent, t as _plugin_vue_export_helper_default } from "./app-MQ8Lei1_.js";
+// docs/full-stack/data-management/ES.md
+var _pageData = JSON.parse("{\"path\":\"/full-stack/data-management/ES.html\",\"title\":\"\",\"lang\":\"en-US\",\"frontmatter\":{\"head\":[[\"script\",{\"type\":\"application/ld+json\"},\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"Article\\\",\\\"headline\\\":\\\"\\\",\\\"dateModified\\\":\\\"2021-10-18T01:33:06.000Z\\\",\\\"author\\\":[]}\"],[\"meta\",{\"property\":\"og:url\",\"content\":\"https://blog.windstone.work/full-stack/data-management/ES.html\"}],[\"meta\",{\"property\":\"og:site_name\",\"content\":\"风动之石的博客\"}],[\"meta\",{\"property\":\"og:type\",\"content\":\"article\"}],[\"meta\",{\"property\":\"og:locale\",\"content\":\"en-US\"}],[\"meta\",{\"property\":\"og:updated_time\",\"content\":\"2021-10-18T01:33:06.000Z\"}],[\"meta\",{\"property\":\"article:modified_time\",\"content\":\"2021-10-18T01:33:06.000Z\"}]]},\"git\":{\"createdTime\":1587315716000,\"updatedTime\":1634520786000,\"contributors\":[{\"name\":\"wind-stone\",\"username\":\"wind-stone\",\"email\":\"9030638+wind-stone@users.noreply.github.com\",\"commits\":3,\"url\":\"https://github.com/wind-stone\"}]},\"readingTime\":{\"minutes\":0.01,\"words\":2},\"filePathRelative\":\"full-stack/data-management/ES.md\"}");
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+	const _component_global_config = resolveComponent("global-config");
+	return openBlock(), createElementBlock("div", null, [createVNode(_component_global_config)]);
+}
+var ES_default = /*#__PURE__*/ _plugin_vue_export_helper_default({ name: "ES.md" }, [["render", _sfc_render], ["__file", "ES.md"]]);
+export { _pageData, ES_default as default };
